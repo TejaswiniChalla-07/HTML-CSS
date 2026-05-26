@@ -1,0 +1,326 @@
+.sub-button{
+    background-color: rgb(204, 0, 0);
+    color:white;
+    padding-left:16px;
+    padding-right:16px;
+    padding-top:10px;
+    padding-bottom:10px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:14px;
+    font-weight:400;
+    vertical-align: top;
+}
+.sub-button:hover{
+  opacity:0.8;
+}
+.join-button{
+  background-color:rgb(255, 255, 255);
+  color:rgb(6, 95, 212);
+  padding-left:16px;
+  padding-right:16px;
+  padding-top:10px;
+  padding-bottom:10px;
+  border-color:rgb(6, 95, 212) ;  
+  border-style:solid;
+  border-radius:2px;
+  cursor:pointer;
+  margin-left:8px;
+  border-width:0.8px;
+  vertical-align: top;
+}
+.join-button:hover{
+  background-color:rgb(6, 95, 212) ;
+  color:rgb(255, 255, 255);
+}
+.tweet-button{
+  background-color:rgb(6, 95, 212);
+  border:none;
+  color:white;
+  padding-left:16px;
+  padding-right:16px;
+  padding-top:10px;
+  padding-bottom:10px;
+  font-weight:bold;
+  border-radius:20px;
+  font-size:15px;
+  cursor:pointer; 
+  vertical-align: top; 
+}
+.request-button {
+  background-color: black;
+  color:white;
+  font-size:15px;
+  height:39px;
+  width:180px;
+  cursor:pointer;
+  transition:opacity 0.15s;
+  cursor:pointer;
+  vertical-align: top;
+}
+.request-button:hover{
+  opacity:0.3
+}
+.request-button:active{
+  opacity:0;
+}
+.add-to-cart{
+  background-color: rgb(250, 242, 4);
+  color:black;
+  height:40px;
+  width:200px;
+  font-size:20px;
+  border-radius:20px;
+  border:none;
+  font-weight:bold;
+  transition:opacity 0.15s;
+  cursor:pointer;
+  vertical-align: top;
+}
+.add-to-cart:hover{
+  background-color:rgb(255, 213, 0);
+
+}
+.sign-upbutton{
+  background-color:rgba(6, 118, 6, 0.595);
+  color:white;
+  height:43px;
+  width:100px;
+  border:none;
+  border-radius:8px;
+  font-weight:bold;
+  transition:opacity 0.15s;
+  cursor:pointer;
+  vertical-align: top;
+}
+.sign-upbutton:hover{
+  box-shadow:5px 5px 10px grey;
+}
+.get-started{
+  background-color:rgb(244, 78, 244);
+  color:white;
+  height:50px;
+  width:100px;
+  font-weight:bold;
+  border:none;
+  border-radius:8px;
+  transition:opacity 0.15s;
+  cursor:pointer;
+  vertical-align: top;
+}
+.get-started:hover{
+  opacity:0.8;
+}
+.download{
+  background-color:rgb(251, 250, 250) ;
+  height:50px;
+  width:120px;
+  border-style:solid;
+  font-weight:bold;
+  color:grey;
+  border-radius:5px;
+  border-color:rgb(147, 128, 128);
+  cursor:pointer;
+  transition: background-color 0.15s color 0.15s;
+  vertical-align: top;
+}
+.download:hover{
+  background-color:rgb(147, 128, 128);
+  color:rgb(251, 250, 250);
+}
+.applybutton{
+  background-color: rgb(31, 124, 231);
+  height:50px;
+  width:250px;
+  border:none;
+  border-radius:25px;
+  color:white;
+  font-weight:bold;
+  font-size:15px;
+  cursor:pointer;
+  vertical-align: top;
+}
+.applybutton:hover{
+  opacity:0.15
+}
+.savebutton{
+  background-color: white;
+  height:50px;
+  width:90px;
+  color:rgb(29, 89, 228);
+  border-color: rgb(42, 100, 235);
+  border-radius:30px;
+  font-weight:bold;
+  font-size:18px;
+  cursor:pointer;
+  vertical-align: top;
+}
+.savebutton:hover{
+  border-style:solid;
+  border-width:4px;
+  cursor:pointer;
+}
+.amazon-link:hover{
+  color:pink;
+}
+.product-name{
+  font-size:30px;
+  font-weight:bold;
+}
+.price{
+  color:green;
+  font-weight:bold;
+  font-size:20px;
+
+}
+.u{
+  font-size:20px;
+}
+.cart-button{
+  background-color: rgb(250, 242, 4);
+  color:black;
+  height:40px;
+  width:200px;
+  font-size:20px;
+  border-radius:20px;
+  border:none;
+  font-weight:bold;
+  transition:opacity 0.15s;
+  margin-right: 6px;
+  cursor:pointer;
+  vertical-align: top;
+
+}
+.cart-button:hover{
+  background-color:rgb(255, 213, 0);
+}
+.buy-button{
+  background-color: rgb(250, 193, 4);
+  color:black;
+  height:40px;
+  width:200px;
+  font-size:20px;
+  border-radius:20px;
+  border:none;
+  font-weight:bold;
+  transition:opacity 0.15s;
+  margin-right: 6px;
+  cursor:pointer;
+  vertical-align: top;
+}
+.buy-button:hover{
+   background-color:rgb(255, 213, 0);
+}
+.B{
+  padding-left:16px;
+  padding-right:16px;
+  padding-top:10px;
+  padding-bottom:10px;
+  border-radius:3px;
+  border-style:solid;
+  border-color:grey;
+  cursor:pointer;
+}
+.N{
+  padding-left:16px;
+  padding-right:16px;
+  padding-top:10px;
+  padding-bottom:10px;
+  border-radius:3px;
+  border-style:solid;
+  border-color:grey;
+  cursor:pointer;
+  vertical-align: top;
+}
+.S{
+  background-color: green;
+  color:white;
+  padding-left:16px;
+  padding-right:16px;
+  padding-top:10px;
+  padding-bottom:10px;
+  border:none;
+  font-weight:bold;
+  font-size:20px;
+  cursor:pointer;
+  vertical-align: top;
+}
+.S:hover{
+  padding-left:26px;
+  padding-right:26px; 
+}
+.sh{
+  background-color: green;
+  color:white;
+  padding-left:16px;
+  padding-right:16px;
+  padding-top:10px;
+  padding-bottom:10px;
+  border:none;
+  font-weight:bold;
+  font-size:20px;
+  cursor:pointer;
+  vertical-align: top;
+}
+.sh:active{
+    box-shadow: 5px 5px 10px grey;
+
+}
+.O{
+  background-color: green;
+  color:white;
+  padding-left:16px;
+  padding-right:16px;
+  padding-top:10px;
+  padding-bottom:10px;
+  border:none;
+  font-weight:bold;
+  font-size:20px;
+  cursor:pointer;
+  vertical-align: top;
+  margin-right:10px;
+  margin-left:10px;
+}
+.O:hover{
+  padding-left:26px;
+  padding-right:26px; 
+}
+.T{
+  background-color: green;
+  color:white;
+  padding-left:16px;
+  padding-right:16px;
+  padding-top:10px;
+  padding-bottom:10px;
+  border:none;
+  font-weight:bold;
+  font-size:20px;
+  cursor:pointer;
+  vertical-align: top;
+  margin-right:10px;
+  margin-left:10px;
+}
+.T:hover{
+  padding-left:26px;
+  padding-right:26px; 
+}
+.Th{
+  background-color: green;
+  color:white;
+  padding-left:16px;
+  padding-right:16px;
+  padding-top:10px;
+  padding-bottom:10px;
+  border:none;
+  font-weight:bold;
+  font-size:20px;
+  cursor:pointer;
+  vertical-align: top;
+  margin-right:10px;
+  margin-left:10px;
+}
+.Th:hover{
+  padding-left:26px;
+  padding-right:26px; 
+}

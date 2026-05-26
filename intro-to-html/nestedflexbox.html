@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    .flexbox{
+      display:flex;
+      flex-direction:row;
+      height:50px;
+    }
+    .column1{
+      display:flex;
+      background-color:pink;
+      width:100px;
+      justify-content:center;
+      align-items:center;
+    }
+    .item{
+      background-color: black;
+      color: white;
+    }
+    .column2{
+      display:flex;
+      background-color:rgb(54, 189, 238);
+      width:200px;
+      justify-content:center;
+      align-items:center;
+      
+    }
+   .flexbox1 {
+  display: flex;
+  flex-direction: row;
+  height: 50px;
+}
+
+.column3 {
+  background-color: lightpink;
+  width: 100px;
+}
+
+.column4 {
+  background-color: lightblue;
+  width: 200px;
+}
+
+.row2 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.row2-item {
+  background-color: black;
+  color: white;
+}
+div {
+  font-family: Arial;
+}
+
+.box {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 15px;
+  padding-right: 15px;
+  width: 400px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.25);
+  border-radius: 4px;
+  margin-top: 20px;
+  margin-left: 20px;
+ 
+}
+.inbox{
+  font-size: 14px;
+  color: rgb(208, 205, 205);
+  margin-bottom: 20px;
+}
+.email {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.sender-picture-container {
+  margin-right: 10px;
+}
+
+.profile {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 25px;
+}
+
+.email-content {
+  flex: 1;
+
+}
+
+.email-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 3px;
+}
+
+.sender-name {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.send-time {
+  font-size: 14px;
+  color: rgb(120, 120, 120);
+}
+
+.subject {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.message {
+  color: rgb(120, 120, 120);
+}
+
+  
+  </style>
+</head>
+<body>
+ <div class="flexbox">
+  <div class="column1">
+    <div class="item">item1</div>
+  </div>
+  <div class="column2"></div>
+ </div>
+   <div class="flexbox1">
+      <div class="column3"></div>
+      <div class="column4">
+        <div>row1</div>
+        <div class="row2">
+          <div class="row2-item">row2</div>
+          <div class="row2-item">row2</div>
+        </div>
+      </div>
+    </div>
+
+
+  <div class="box">
+  <div class="inbox">ALL INBOXES</div>
+  <div class="email">
+    <div class="sender-picture-container">
+      <img class="profile" src="img2.jpg">
+    </div>
+    <div class="email-content">
+      <div class="email-header">
+        <div class="sender-name">Chewy Promotions</div>
+        <div class="send-time">4:58 PM</div>
+      </div>
+      <div class="subject">
+        Biggest sales of the year!
+      </div>
+      <div class="message">
+        Hey there! We're writing to tell you about our...
+      </div>
+    </div>
+  </div> <!-- ✅ EDIT 1: added this closing tag to close .email -->
+
+  <div class="email"> <!-- ✅ EDIT 2: changed "box1" → "email" -->
+    <!-- ✅ EDIT 3: deleted the <div class="sender-picture"> line entirely -->
+    <div class="sender-picture-container">
+      <img class="profile" src="img3.jpg">
+    </div>
+    <div class="email-content">
+      <div class="email-header">
+        <div class="sender-name">Best Buy</div>
+        <div class="send-time">12:32 PM</div>
+      </div>
+      <div class="subject">
+        Your Best Buy eReceipt
+      </div>
+      <div class="message">
+        Thank you for shopping at Best Buy, here is...
+      </div>
+    </div>
+  </div> <!-- ✅ EDIT 4: this now correctly closes .email (was closing .sender-picture before) -->
+ <!-- ✅ EDIT 5: added this to close .box -->
+<div class="email"> <!-- ✅ EDIT 2: changed "box1" → "email" -->
+    <!-- ✅ EDIT 3: deleted the <div class="sender-picture"> line entirely -->
+    <div class="sender-picture-container">
+      <img class="profile" src="image_practice.jpg">
+    </div>
+    <div class="email-content">
+      <div class="email-header">
+        <div class="sender-name">Netflix</div>
+        <div class="send-time">9:00 AM</div>
+      </div>
+      <div class="subject">
+        Your Best Buy eReceipt
+      </div>
+      <div class="message">
+        Thank you for shopping at Best Buy, here is...
+      </div>
+    </div>
+  </div> <!-- ✅ EDIT 4: this now correctly closes .email (was closing .sender-picture before) -->
+
+</div> <!-- ✅ EDIT 5: added this to close .box -->
+</div>
+
+</body>
+</html>

@@ -1,0 +1,154 @@
+.font{
+  font-size:25px;
+  font-weight:bold;
+  font-family:Tahoma;
+}
+.Bd{
+  font-size:30px;
+  font-weight:bold;
+  font-family:Arial;
+  margin-bottom:2px;
+}
+.SE{
+  color:Red;
+  font-family:Arial;
+  font-style:italic;
+  font-size:20px;
+  margin-top:0;
+}
+.HC{
+  font-size:30px;
+  font-weight:bold;
+  font-family:Verdana;
+  margin-bottom:3px;
+}
+.BC{
+  color:rgb(136, 127, 127);
+  font-family:Verdana;
+  margin-top:0;
+}
+.Sen{
+  font-family:Verdana;
+  color:black;
+  font-size:20px;
+  width:250px;
+}
+.getS{
+  background-color:green;
+  font-family:Arial;
+  color:white;
+  border:none;
+  padding-top:10px;
+  padding-bottom:10px;
+  padding-left:18px;
+  padding-right:18px;
+  border-radius:4px;
+}
+.H{
+  color:Black;
+  font-size:40px;
+  font-weight:bold;
+  font-family:Arial;
+  text-align:center;
+  margin-bottom:20px;
+}
+.J{
+  text-align:center;
+  color:black;
+  font-size:20px;
+  margin-top:0;
+}
+.L{
+  text-align:center;
+  color:grey;
+  font-size:20px
+}
+.new{
+  color:orangered;
+  text-align:center;
+  font-weight:bold;
+  font-family:Arial;
+  margin-bottom:7;
+}
+.name{
+  margin-top:0;
+  color:Black;
+  font-family:Arial;
+  font-size:30;
+  text-align:center;
+  font-weight:bold;
+  margin-bottom:7;
+}
+.Teja{
+  color:Black;
+  font-family:Arial;
+  font-size:50;
+  text-align:center;
+  font-weight:bold;
+  margin-top:0;
+  margin-bottom:10;
+
+}
+.Dollar{
+  color:rgba(0, 0, 0, 0.903);
+  text-align:center;
+  font-family:Arial;
+  font-weight:bold;
+}
+.Buy{
+  color:white;
+  background-color:blue;
+  padding:10px 20px;
+  border-radius:20px;
+  display:block;
+  margin:20px auto;
+}
+.number{
+  color:Black;
+  font-family:Arial;
+  font-size:50;
+  margin-bottom:10px;
+}
+.Currency{
+  color:rgb(99, 96, 96);
+  font-size:30px;
+}
+.Num{
+  color:darkgreen;
+  font-weight:bold;
+  font-family: Arial;
+}
+.C{
+  font-family:Arial;
+  font-weight:bold;
+  color:rgba(36, 28, 28, 0.878);
+}
+.P{
+  color:red;
+}
+.Free{
+  color:black;
+  font-family:Arial;
+  color:black;
+  font-weight:bold;
+  font-size:20px;
+}
+.code{
+  color:rgb(99, 96, 96);;
+  font-weight:100;
+  font-size:20px;
+}
+.Tejaswini{
+  color:black;
+  font-size:20px;
+  font-family:Arial;
+  width:560px;
+}
+.link{
+  color:rgb(33, 153, 201);
+}
+.G{
+  color:black;
+  font-size:20px;
+  font-family:Arial;
+}
